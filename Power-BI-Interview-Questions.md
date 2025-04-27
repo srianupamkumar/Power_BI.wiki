@@ -1,18 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Power BI Interview Questions</title>
-  <style>
-    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; }
-    h1 { color: #2F4F4F; }
-    h2 { color: #4682B4; margin-top: 1em; }
-    ul { margin-left: 1em; }
-    li { margin: 0.5em 0; }
-  </style>
-</head>
 <body>
   <h1>Power BI Interview Questions</h1>
 
