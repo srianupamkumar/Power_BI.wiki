@@ -123,6 +123,14 @@
     <li>How can you negotiate a higher salary for a Power BI role?<div class="answer">Highlight past impact, market benchmarks, unique skills, and holistic compensation including benefits.</div></li>
     <li>Strategies to grow in a Power BI career?<div class="answer">Follow community blogs, earn certifications, build custom visuals, and participate in user groups.</div></li>
   </ol>
+ <h2>Additional Questions</h2>
+  <ol>
+    <li>What is the difference between a dashboard and a report in Power BI?<div class="answer">A dashboard is a single-page, often called a canvas, that uses visualizations to tell a story. It is a collection of visuals from different reports and datasets. A report, on the other hand, is a multi-page document that is based on a single dataset and contains a collection of visuals that represent different aspects of the data.</div></li>
+    <li>What are the different types of filters in Power BI?<div class="answer">Power BI offers various types of filters, including visual-level filters, page-level filters, report-level filters, drillthrough filters, and cross-report filters. Each serves a different purpose in refining data displayed in reports and dashboards.</div></li>
+    <li>Explain the concept of 'Quick Measures' in Power BI.<div class="answer">Quick Measures are pre-built DAX formulas provided by Power BI that allow users to perform common and powerful calculations without having to write DAX code manually. They are useful for users who are not familiar with DAX.</div></li>
+    <li>What is the use of 'Bookmarks' in Power BI?<div class="answer">Bookmarks capture the current state of a report page, including filters and visuals. They can be used to create interactive reports, allowing users to navigate to different views or highlight specific insights.</div></li>
+    <li>How does Power BI handle security and data privacy?<div class="answer">Power BI handles security through features like Row-Level Security (RLS), which restricts data access for given users. It also integrates with Azure Active Directory for authentication and supports data encryption both at rest and in transit.</div></li>
+  </ol>
 
 </body>
 </html>
